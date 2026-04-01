@@ -1,0 +1,141 @@
+/* ── Importing Google Fonts ── */
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap");
+
+/* ── Importing component files ── */
+@import url("components/container.css");
+@import url("components/avatar.css");
+@import url("components/button.css");
+@import url("components/banner.css");
+@import url("components/social.css");
+
+/* ── Variables ── */
+:root {
+  --bg: #0e0e0e;
+  --surface: #161616;
+  --border: #2a2a2a;
+  --text: #f0ece4;
+  --muted: #888;
+  --accent: #e8c170;
+  --accent-dim: rgba(232, 193, 112, 0.12);
+  --radius: 16px;
+}
+
+/* ── Reset & Base ── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 300;
+  line-height: 1.7;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* ── General typography ── */
+a {
+  text-decoration: none;
+}
+
+h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-top: 3rem;
+  margin-bottom: 0.6rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border);
+  position: relative;
+}
+
+h2::before {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 2.5rem;
+  height: 2px;
+  background: var(--accent);
+  border-radius: 2px;
+}
+
+/* ── Section layout ── */
+.page-content {
+  padding: 0 1.5rem 4rem;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+/* ── Intro paragraph ── */
+.intro-text {
+  font-size: 1.1rem;
+  color: var(--muted);
+  max-width: 520px;
+  margin-bottom: 0.75rem;
+  animation: fadeUp 0.7s 0.15s ease both;
+}
+
+/* ── Section paragraphs ── */
+.section-text {
+  color: #b0a898;
+  font-size: 1rem;
+  max-width: 560px;
+  margin-bottom: 0.5rem;
+}
+
+/* ── More about me link ── */
+.link-more {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px solid var(--accent);
+  padding-bottom: 1px;
+  margin-bottom: 1rem;
+  transition: opacity 0.2s;
+  animation: fadeUp 0.7s 0.2s ease both;
+}
+
+.link-more:hover {
+  opacity: 0.7;
+}
+
+/* ── Follow section heading ── */
+.follow-heading {
+  margin-top: 4rem;
+}
+
+/* ── Divider ornament ── */
+.page-footer {
+  text-align: center;
+  color: var(--border);
+  font-size: 0.9rem;
+  margin-top: 5rem;
+  padding-bottom: 3rem;
+  letter-spacing: 0.3em;
+}
+
+/* ── Animation ── */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
